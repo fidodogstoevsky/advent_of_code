@@ -1,0 +1,1 @@
+My solutions to Advent of Code 2026, in python. Each day's directory contains my code in day#.py, tests in test_day#.py. I used no AI for my solutions or tests. After submitting my correct solutions, I used claude to grade and correct my solutions, that version is in day#-corrected.py. 
